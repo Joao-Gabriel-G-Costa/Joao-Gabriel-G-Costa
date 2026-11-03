@@ -17,7 +17,7 @@ Tenho interesse em oportunidades como **Desenvolvedor Full Stack Júnior** e **D
 - Java, Quarkus, Spring Boot (conhecimentos básicos) e Python
 
 **Banco de dados**
-- SQL Server, MySQL e SQL
+- SQL Server, PostgreSQL, MySQL e SQL
 
 **Ferramentas**
 - Git, GitHub, Maven, DBeaver, IntelliJ IDEA e VS Code
@@ -39,6 +39,32 @@ Projeto de previsão de precipitação mensal utilizando redes neurais LSTM e da
 **Tecnologias:** Python, TensorFlow, Pandas, NumPy e Scikit-learn.
 
 [Ver repositório](https://github.com/Joao-Gabriel-G-Costa/previsao-precipitacao-lstm-goiania)
+
+### NFC Caelline — cartão profissional digital
+
+Site responsivo para apresentação de uma fisioterapeuta, com identidade visual, contatos e publicação preparada para GitHub Pages.
+
+**Tecnologias:** React, TypeScript, Vite e CSS.
+
+[Ver repositório](https://github.com/Joao-Gabriel-G-Costa/NFC_CAELLINE)
+
+### HelpDesk — gestão de chamados
+
+Projeto em desenvolvimento com backend Spring Boot, cadastro e consulta de usuários, controle de acesso e PostgreSQL. O frontend e o fluxo completo de chamados ainda estão em construção.
+
+[Ver repositório](https://github.com/Joao-Gabriel-G-Costa/helpdesk)
+
+### GYNLOG — controle de gastos de frota
+
+Projeto acadêmico em equipe, com Java Swing, persistência em arquivos e relatórios. A documentação identifica os integrantes.
+
+[Ver repositório](https://github.com/Joao-Gabriel-G-Costa/ProjetoIntegrador)
+
+### Portfólio pessoal
+
+Apresentação dos projetos, tecnologias e resultados da pesquisa.
+
+[Ver código do portfólio](https://github.com/Joao-Gabriel-G-Costa/Portifolio)
 
 ### Próximos projetos
 
