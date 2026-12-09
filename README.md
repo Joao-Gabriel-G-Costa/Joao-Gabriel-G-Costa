@@ -2,7 +2,7 @@
   <img src="./assets/profile-header.svg" width="100%" alt="João Gabriel — desenvolvimento web, APIs e dados" />
 </p>
 
-<h1 align="center">João Gabriel Gonçalves Costa</h1>
+<h2 align="center">Oi, eu sou o João! 👋</h2>
 
 <p align="center">
   <strong>Desenvolvimento Full Stack · React · TypeScript · Java</strong><br />
@@ -17,7 +17,7 @@
 
 ---
 
-### 01 / Sobre mim
+### 🧑‍💻 Um pouco sobre mim
 
 Sou estudante de **Engenharia de Software na SENAI FATESG**, com formação técnica em Desenvolvimento de Sistemas. Desenvolvo interfaces, APIs e integrações, com atenção às regras de negócio e à resolução de problemas.
 
@@ -25,7 +25,12 @@ Atuo como **Estagiário de TI na GETIN da Casa da Indústria (FIEG)**, trabalhan
 
 **Busco oportunidades como Desenvolvedor Full Stack Júnior ou Backend Júnior.**
 
-### 02 / Tecnologias na prática
+### ⚡ Minha caixa de ferramentas
+
+<p align="center">
+  <img src="./assets/tech-stack.svg" width="100%" alt="React, TypeScript, Java, Quarkus, Python e SQL" />
+</p>
+
 
 | Área | Tecnologias e ferramentas |
 | :--- | :--- |
@@ -35,37 +40,37 @@ Atuo como **Estagiário de TI na GETIN da Casa da Indústria (FIEG)**, trabalhan
 | Pesquisa | TensorFlow / Keras · Pandas · NumPy · Scikit-learn |
 | Desenvolvimento | Git · GitHub · Maven · DBeaver · IntelliJ IDEA · VS Code |
 
-### 03 / Projetos selecionados
+### 🚀 Do código para a prática
 
-#### Previsão de precipitação · Goiânia
+#### 🌧️ Previsão de precipitação · Goiânia
 **Pesquisa acadêmica** &nbsp; / &nbsp; Python · TensorFlow · Pandas
 
 Previsão mensal com redes LSTM e dados históricos do INMET. Inclui comparação com referências estatísticas e validação temporal. Os resultados e as limitações estão documentados; trata-se de um estudo experimental.
 
 [Explorar a pesquisa →](https://github.com/Joao-Gabriel-G-Costa/previsao-precipitacao-lstm-goiania)
 
-#### NFC Caelline · cartão profissional digital
+#### 📱 NFC Caelline · cartão profissional digital
 **Site implementado** &nbsp; / &nbsp; React · TypeScript · Vite · CSS
 
 Apresentação profissional responsiva, pensada para acesso pelo celular via cartão NFC. Reúne informações, contatos e navegação acessível em um site estático.
 
 [Explorar o projeto →](https://github.com/Joao-Gabriel-G-Costa/NFC_CAELLINE)
 
-#### HelpDesk · gestão de chamados de TI
+#### 🛠️ HelpDesk · gestão de chamados de TI
 **Em desenvolvimento** &nbsp; / &nbsp; Java · Spring Boot · PostgreSQL
 
 Backend com cadastro e consulta de usuários, validação, autenticação e controle de acesso. O frontend e o fluxo completo de chamados ainda estão planejados.
 
 [Acompanhar o desenvolvimento →](https://github.com/Joao-Gabriel-G-Costa/helpdesk)
 
-#### GYNLOG · controle de gastos de frota
+#### 🚚 GYNLOG · controle de gastos de frota
 **Projeto acadêmico em equipe** &nbsp; / &nbsp; Java Swing · arquivos de texto · iText
 
 Aplicação desktop para veículos, despesas, movimentações e relatórios PDF. Desenvolvida em equipe na SENAI FATESG; os integrantes e a autoria compartilhada estão identificados no repositório.
 
 [Conhecer o trabalho em equipe →](https://github.com/Joao-Gabriel-G-Costa/ProjetoIntegrador)
 
-### 04 / Experiência e formação
+### 🧭 Minha trajetória
 
 **Casa da Indústria · GETIN — Estagiário de TI**  
 Desenvolvimento de um módulo do EducacionalWEB: interfaces em React e TypeScript, endpoints em Java com Quarkus e integração com SQL Server. Atuação também em consultas SQL, correção de inconsistências e testes.
@@ -88,6 +93,5 @@ Ideias em planejamento, ainda sem entrega completa publicada.
 ---
 
 <p align="center">
-  <strong>Da interface à regra de negócio.</strong><br />
-  <sub>Construindo, testando e aprendendo a cada projeto.</sub>
+  <img src="./assets/profile-footer.svg" width="100%" alt="Próximo commit, próxima descoberta. Construindo, testando e aprendendo." />
 </p>
