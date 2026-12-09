@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">João Gabriel — desenvolvimento web, APIs e dados</title>
+  <desc id="desc">Painel azul profundo com linhas de conexão verde-água. Uma breve animação desenha o circuito e termina em quatro segundos.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0b1426"/><stop offset="1" stop-color="#142c41"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8ba7c5" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <style>
+    .trace { stroke-dasharray: 900; stroke-dashoffset: 0; animation: draw 4s ease-out 1; }
+    @keyframes draw { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <rect width="960" height="280" rx="20" fill="url(#bg)"/>
+  <rect width="960" height="280" rx="20" fill="url(#grid)"/>
+  <path d="M0 1H960" stroke="#63dfc0" stroke-width="3"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="48" y="57" fill="#79e5cc" font-size="16" font-weight="600" letter-spacing="4">JOÃO GABRIEL / DEV</text>
+    <text x="45" y="124" fill="#f1f6ff" font-size="48" font-weight="700">Ideias conectadas.</text>
+    <text x="45" y="181" fill="#f1f6ff" font-size="48" font-weight="700">Software em construção.</text>
+    <text x="48" y="238" fill="#b9cbe0" font-size="18" letter-spacing="2">WEB  /  APIs  /  DADOS</text>
+  </g>
+  <g fill="none" stroke="#63dfc0" stroke-width="2">
+    <path d="M688 66H802L842 106V194L806 230H720" stroke-opacity=".2"/>
+    <path class="trace" d="M688 66H802L842 106V194L806 230H720"/>
+    <path d="M876 50V94L904 122V244" stroke-opacity=".25"/>
+    <path d="M720 36H820L858 74" stroke-opacity=".25"/>
+  </g>
+  <g fill="#0f2336" stroke="#79e5cc" stroke-width="2">
+    <circle cx="688" cy="66" r="6"/><circle cx="720" cy="230" r="6"/>
+    <rect x="818" y="126" width="48" height="48" rx="12"/>
+  </g>
+  <path d="m836 142-8 8 8 8m12-16 8 8-8 8" fill="none" stroke="#c1f8e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

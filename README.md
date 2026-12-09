@@ -1,88 +1,93 @@
-# João Gabriel Gonçalves Costa
+<p align="center">
+  <img src="./assets/profile-header.svg" width="100%" alt="João Gabriel — desenvolvimento web, APIs e dados" />
+</p>
 
-### Desenvolvedor Full Stack | React • TypeScript • Java • Quarkus
+<h1 align="center">João Gabriel Gonçalves Costa</h1>
 
-Estudante de Engenharia de Software, com formação técnica em Desenvolvimento de Sistemas e experiência prática no desenvolvimento e manutenção de aplicações corporativas.
+<p align="center">
+  <strong>Desenvolvimento Full Stack · React · TypeScript · Java</strong><br />
+  Goiânia, Goiás, Brasil
+</p>
 
-Atualmente, atuo como Estagiário de TI na GETIN da Casa da Indústria (FIEG), trabalhando com desenvolvimento web, integração de sistemas, bancos de dados e resolução de problemas técnicos.
+<p align="center">
+  <a href="https://github.com/Joao-Gabriel-G-Costa/Portifolio">Portfólio · código</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-gabriel-gon%C3%A7alves-costa-29b908309">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:jgcostagabriel@gmail.com">E-mail</a>
+</p>
 
-Tenho interesse em oportunidades como **Desenvolvedor Full Stack Júnior** e **Desenvolvedor Backend Júnior**.
+---
 
-## Tecnologias e ferramentas
+### 01 / Sobre mim
 
-**Frontend**
-- React, TypeScript, JavaScript, HTML e CSS
+Sou estudante de **Engenharia de Software na SENAI FATESG**, com formação técnica em Desenvolvimento de Sistemas. Desenvolvo interfaces, APIs e integrações, com atenção às regras de negócio e à resolução de problemas.
 
-**Backend**
-- Java, Quarkus, Spring Boot (conhecimentos básicos) e Python
+Atuo como **Estagiário de TI na GETIN da Casa da Indústria (FIEG)**, trabalhando com aplicações corporativas, consultas SQL, investigação de falhas e testes de funcionalidades.
 
-**Banco de dados**
-- SQL Server, PostgreSQL, MySQL e SQL
+**Busco oportunidades como Desenvolvedor Full Stack Júnior ou Backend Júnior.**
 
-**Ferramentas**
-- Git, GitHub, Maven, DBeaver, IntelliJ IDEA e VS Code
+### 02 / Tecnologias na prática
 
-## Experiência profissional
+| Área | Tecnologias e ferramentas |
+| :--- | :--- |
+| Interfaces | React · TypeScript · JavaScript · HTML · CSS · Vite |
+| Backend | Java · Quarkus · Spring Boot *(conhecimentos básicos)* · Python |
+| Dados | SQL Server · PostgreSQL · MySQL · SQL |
+| Pesquisa | TensorFlow / Keras · Pandas · NumPy · Scikit-learn |
+| Desenvolvimento | Git · GitHub · Maven · DBeaver · IntelliJ IDEA · VS Code |
 
-**Casa da Indústria — GETIN | Estagiário de TI**
+### 03 / Projetos selecionados
 
-Atuação no desenvolvimento de um módulo do sistema EducacionalWEB, incluindo interfaces em React e TypeScript, backend em Java com Quarkus, implementação de endpoints e integração com SQL Server.
+#### Previsão de precipitação · Goiânia
+**Pesquisa acadêmica** &nbsp; / &nbsp; Python · TensorFlow · Pandas
 
-Também realizo consultas SQL, investigação de falhas, correção de inconsistências e testes de funcionalidades.
+Previsão mensal com redes LSTM e dados históricos do INMET. Inclui comparação com referências estatísticas e validação temporal. Os resultados e as limitações estão documentados; trata-se de um estudo experimental.
 
-## Projetos em destaque
+[Explorar a pesquisa →](https://github.com/Joao-Gabriel-G-Costa/previsao-precipitacao-lstm-goiania)
 
-### Previsão de precipitação com LSTM — Goiânia
+#### NFC Caelline · cartão profissional digital
+**Site implementado** &nbsp; / &nbsp; React · TypeScript · Vite · CSS
 
-Projeto de previsão de precipitação mensal utilizando redes neurais LSTM e dados meteorológicos históricos do INMET.
+Apresentação profissional responsiva, pensada para acesso pelo celular via cartão NFC. Reúne informações, contatos e navegação acessível em um site estático.
 
-**Tecnologias:** Python, TensorFlow, Pandas, NumPy e Scikit-learn.
+[Explorar o projeto →](https://github.com/Joao-Gabriel-G-Costa/NFC_CAELLINE)
 
-[Ver repositório](https://github.com/Joao-Gabriel-G-Costa/previsao-precipitacao-lstm-goiania)
+#### HelpDesk · gestão de chamados de TI
+**Em desenvolvimento** &nbsp; / &nbsp; Java · Spring Boot · PostgreSQL
 
-### NFC Caelline — cartão profissional digital
+Backend com cadastro e consulta de usuários, validação, autenticação e controle de acesso. O frontend e o fluxo completo de chamados ainda estão planejados.
 
-Site responsivo para apresentação de uma fisioterapeuta, com identidade visual, contatos e publicação preparada para GitHub Pages.
+[Acompanhar o desenvolvimento →](https://github.com/Joao-Gabriel-G-Costa/helpdesk)
 
-**Tecnologias:** React, TypeScript, Vite e CSS.
+#### GYNLOG · controle de gastos de frota
+**Projeto acadêmico em equipe** &nbsp; / &nbsp; Java Swing · arquivos de texto · iText
 
-[Ver repositório](https://github.com/Joao-Gabriel-G-Costa/NFC_CAELLINE)
+Aplicação desktop para veículos, despesas, movimentações e relatórios PDF. Desenvolvida em equipe na SENAI FATESG; os integrantes e a autoria compartilhada estão identificados no repositório.
 
-### HelpDesk — gestão de chamados
+[Conhecer o trabalho em equipe →](https://github.com/Joao-Gabriel-G-Costa/ProjetoIntegrador)
 
-Projeto em desenvolvimento com backend Spring Boot, cadastro e consulta de usuários, controle de acesso e PostgreSQL. O frontend e o fluxo completo de chamados ainda estão em construção.
+### 04 / Experiência e formação
 
-[Ver repositório](https://github.com/Joao-Gabriel-G-Costa/helpdesk)
+**Casa da Indústria · GETIN — Estagiário de TI**  
+Desenvolvimento de um módulo do EducacionalWEB: interfaces em React e TypeScript, endpoints em Java com Quarkus e integração com SQL Server. Atuação também em consultas SQL, correção de inconsistências e testes.
 
-### GYNLOG — controle de gastos de frota
-
-Projeto acadêmico em equipe, com Java Swing, persistência em arquivos e relatórios. A documentação identifica os integrantes.
-
-[Ver repositório](https://github.com/Joao-Gabriel-G-Costa/ProjetoIntegrador)
-
-### Portfólio pessoal
-
-Apresentação dos projetos, tecnologias e resultados da pesquisa.
-
-[Ver código do portfólio](https://github.com/Joao-Gabriel-G-Costa/Portifolio)
-
-### Próximos projetos
-
-- **Gerenciador de tarefas Full Stack:** aplicação com React, TypeScript, Java, Spring Boot e PostgreSQL.
-- **Sistema de controle de estoque:** API com Java, Spring Boot, banco relacional e regras de negócio.
-
-*Projetos em planejamento e desenvolvimento.*
-
-## Formação acadêmica
-
-**Bacharelado em Engenharia de Software** — SENAI FATESG
-
+**Bacharelado em Engenharia de Software — SENAI FATESG**  
 Previsão de conclusão: dezembro de 2028.
 
-**Técnico em Desenvolvimento de Sistemas** — SESI/SENAI
+**Técnico em Desenvolvimento de Sistemas — SESI/SENAI**
 
-## Contato
+<details>
+  <summary><strong>No radar · próximos projetos</strong></summary>
 
-- **LinkedIn:** [João Gabriel Gonçalves Costa](https://www.linkedin.com/in/jo%C3%A3o-gabriel-gon%C3%A7alves-costa-29b908309)
-- **E-mail:** jgcostagabriel@gmail.com
-- **Localização:** Goiânia, Goiás, Brasil
+- **Gerenciador de tarefas Full Stack:** React, TypeScript, Java, Spring Boot e PostgreSQL.
+- **Sistema de controle de estoque:** API Java, banco relacional e regras de negócio.
+
+Ideias em planejamento, ainda sem entrega completa publicada.
+
+</details>
+
+---
+
+<p align="center">
+  <strong>Da interface à regra de negócio.</strong><br />
+  <sub>Construindo, testando e aprendendo a cada projeto.</sub>
+</p>
